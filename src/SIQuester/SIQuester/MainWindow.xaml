@@ -34,7 +34,7 @@
         <siqcv:FileNameConverter x:Key="FileNameConverter" />
 
         <DataTemplate x:Key="TabItemHeaderTemplate">
-            <DockPanel AllowDrop="True" Height="25" Background="#000000">
+            <DockPanel AllowDrop="True" Height="25" Background="#a8a8a8">
                 <Button
                     Name="cb"
                     Visibility="Hidden"
@@ -59,7 +59,7 @@
                     Text="{Binding Header}"
                     ToolTip="{Binding ToolTip}"
                     Margin="2,0,0,0" 
-                    Foreground="#c4c4c4"
+                    Foreground="#000"
                     />
             </DockPanel>
 
@@ -101,7 +101,7 @@
 
                             <TabPanel
                                 x:Name="HeaderPanel"
-                                Background="#000000"
+                                Background="#969696"
                                 Grid.Column="0"
                                 IsItemsHost="True"
                                 Margin="0"

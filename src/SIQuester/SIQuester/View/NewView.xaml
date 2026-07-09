@@ -78,9 +78,12 @@
     
     <ScrollViewer
         HorizontalScrollBarVisibility="Auto"
-        VerticalScrollBarVisibility="Auto">
+        VerticalScrollBarVisibility="Auto"
+        Background="#a8a8a8"
+        >
         <Grid
             HorizontalAlignment="Left"
+            Background="#a8a8a8"
             Width="500"
             Margin="5">
             <Grid.RowDefinitions>
@@ -111,9 +114,12 @@
                 Margin="4"
                 ItemsSource="{Binding Templates}"
                 SelectedItem="{Binding CurrentTemplate}"
-                Background="{Binding Theme, Source={x:Static m:AppSettings.Default}, Converter={StaticResource ThemeBackgroundConverter}, FallbackValue=#FFFBFBFF, TargetNullValue=#FFFBFBFF}"
+                Background="#a8a8a8"
                 Foreground="{Binding Theme, Source={x:Static m:AppSettings.Default}, Converter={StaticResource ThemeForegroundConverter}, FallbackValue=Black, TargetNullValue=Black}">
-                <ListView.ItemTemplate>
+
+                <!--Background="{Binding Theme, Source={x:Static m:AppSettings.Default}, Converter={StaticResource ThemeBackgroundConverter}, FallbackValue=#FFFBFBFF, TargetNullValue=#FFFBFBFF}"-->
+                
+               <ListView.ItemTemplate>
                     <DataTemplate>
                         <TextBlock Text="{Binding Name}" />
                     </DataTemplate>

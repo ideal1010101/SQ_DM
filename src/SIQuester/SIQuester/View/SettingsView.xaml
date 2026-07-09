@@ -33,7 +33,9 @@
     
     <ScrollViewer
         VerticalScrollBarVisibility="Auto"
-        HorizontalScrollBarVisibility="Auto">
+        HorizontalScrollBarVisibility="Auto"
+        Background="#a8a8a8"
+        >
         <StackPanel Orientation="Vertical" Margin="10,0,0,10">
             <TextBlock Style="{StaticResource Header}" Text="{x:Static lp:Resources.AppLanguage}" />
 

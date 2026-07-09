@@ -78,8 +78,8 @@
             <RowDefinition Height="Auto" />
             <RowDefinition />
         </Grid.RowDefinitions>
-        
-        <DockPanel Grid.ColumnSpan="3" Height="30" Name="statusBar1" HorizontalAlignment="Stretch" Background="#FFD7EAFF">
+
+        <DockPanel Grid.ColumnSpan="3" Height="30" Name="statusBar1" HorizontalAlignment="Stretch" Background="#a8a8a8">
             <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" VerticalAlignment="Center">
                 <StackPanel.Resources>
                     <Style x:Key="{x:Type Image}" TargetType="{x:Type Image}">

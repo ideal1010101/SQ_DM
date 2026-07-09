@@ -436,7 +436,7 @@
                                     <RowDefinition />
                                 </Grid.RowDefinitions>
 
-                                <Border x:Name="HeaderArea" Grid.ColumnSpan="3" Background="Transparent" />
+                                <Border x:Name="HeaderArea" Grid.ColumnSpan="3" Background="#969696" />
 
                                 <ToggleButton
                                     IsChecked="{Binding IsExpanded}"
@@ -508,7 +508,7 @@
                                     BorderThickness="{TemplateBinding Border.BorderThickness}"
                                     BorderBrush="{TemplateBinding Border.BorderBrush}"
                                     Padding="{TemplateBinding Control.Padding}"
-                                    Background="{TemplateBinding Panel.Background}"
+                                    Background="#a8a8a8"
                                     SnapsToDevicePixels="True"
                                     Grid.Column="2">
                                     <ContentPresenter
@@ -987,7 +987,7 @@
             <siqcv:Multiplier x:Key="Multiplier" />
 
             <ControlTemplate x:Key="QTreeViewScrollViewerTemplate" TargetType="{x:Type ScrollViewer}">
-                <DockPanel Background="#ffffff">
+                <DockPanel Background="#000">
                     <ScrollBar
                         DockPanel.Dock="Right"
                         x:Name="PART_VerticalScrollBar"
@@ -2372,7 +2372,7 @@
                                 BorderThickness="{TemplateBinding Border.BorderThickness}"
                                 BorderBrush="{TemplateBinding Border.BorderBrush}"
                                 Padding="{TemplateBinding Control.Padding}"
-                                Background="{TemplateBinding Panel.Background}"
+                                Background="#a8a8a8"
                                 SnapsToDevicePixels="True">
                                 <ContentPresenter
                                     x:Name="PART_Header"
