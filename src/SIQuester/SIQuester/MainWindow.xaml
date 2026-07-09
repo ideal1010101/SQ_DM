@@ -13,7 +13,7 @@
     xmlns:lp="clr-namespace:SIQuester.Properties"
     mc:Ignorable="d" 
     d:DataContext="{d:DesignInstance Type=vm:MainViewModel}"
-    Title="SIQuester"
+    Title="SIQuester - Idealyx Version"
     Height="450"
     Width="746"
     TitleCharacterCasing="Normal"
@@ -26,7 +26,7 @@
     SnapsToDevicePixels="True"
     TextOptions.TextFormattingMode="Display"
     PreviewKeyDown="Main_PreviewKeyDown"
-    Background="{Binding Theme, Source={x:Static m:AppSettings.Default}, Converter={StaticResource ThemeBackgroundConverter}, FallbackValue=#FFFBFBFF, TargetNullValue=#FFFBFBFF}"
+    Background="#969696"
     Foreground="{Binding Theme, Source={x:Static m:AppSettings.Default}, Converter={StaticResource ThemeForegroundConverter}, FallbackValue=Black, TargetNullValue=Black}">
     <Window.Resources>
         <siqcv:UnionConverter x:Key="UnionConverter" />
